@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kashmir Earthquake</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Raleway:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        h1 {
+            font-weight: bold;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 40px;
+        }
+
+        p {
+            font-size: 23px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        h1 {
+            font-weight: bold;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 50px;
+        }
+
+        h2,
+        h3 {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 30px;
+        }
+
+        h5 {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 30px;
+        }
+
+        h4 {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 26px;
+        }
+
+        .navbar {
+            background-color: black !important;
+            position: sticky !important;
+            left: 0% !important;
+            top: 0 !important;
+            width: 100% !important;
+            z-index: 1000 !important;
+        }
+
+        html,
+        body {
+            max-width: 100%;
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            height: 100%;
+            overflow-y: auto;
+        }
+
+        a {
+            text-decoration: none !important;
+        }
+
+        /* Main Content Styles */
+        .main-content {
+            margin-top: 0px;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            width: 100%;
+            height: 600px;
+            overflow: hidden;
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5));
+        }
+
+        /* Typography */
+        .main-title {
+            font-size: 2.8rem;
+            color: #2C3E50;
+            text-align: center;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .section-title {
+            font-size: 2.4rem;
+            color: #2C3E50;
+            text-align: center;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .title-underline {
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(to right, #6c8cd8, #204a7b);
+            margin: 0 auto 3rem;
+            border-radius: 2px;
+        }
+
+        /* Content Boxes */
+        .content-box {
+            background: #ffffff;
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 2rem;
+        }
+
+        .lead-text {
+            font-size: 1.3rem;
+            line-height: 1.8;
+            color: #34495E;
+            margin-bottom: 2rem;
+        }
+
+        .info-card {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+            border-left: 4px solid #a9cde0;
+        }
+
+        .highlight-box {
+            background: rgba(99, 69, 139, 0.05);
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+            border: 1px solid rgba(99, 69, 139, 0.1);
+        }
+
+        .highlight-box p {
+            color: #2C3E50;
+            font-size: 1.2rem;
+            line-height: 1.7;
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div class="container justify-content-center d-block">
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#link">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="link">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="Home.html" class="navbar-brand">
+                            <img src="images/grp_logo.png" style="width:250px; height: 70px;" class="rounded-pill"></a>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">About Us</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="PeopleBehindUs.html" class="dropdown-item">People Behind Us</a></li>
+                            <li><a href="Impact.html" class="dropdown-item">Impact</a></li>
+                            <li><a href="GoodGovernance.html" class="dropdown-item">Good Governance</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Our Work</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="Education.html" class="dropdown-item">Education</a></li>
+                            <li><a href="Health.html" class="dropdown-item">Health</a></li>
+                            <li><a href="WomenEmpowerment.html" class="dropdown-item">Women Empowerment</a></li>
+                            <li><a href="DisasterResponse.html" class="dropdown-item">Disaster Response</a></li>
+                            <li><a href="Adoption.html" class="dropdown-item">Adoption</a></li>
+                            <li><a href="ChildrenWelfare.html" class="dropdown-item">Children Welfare</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Campaigns</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#" class="dropdown-item">Shiksha Na Ruke</a></li>
+                            <li><a href="StepUpWithHealth.html" class="dropdown-item">Step Up With Health</a></li>
+                            <li><a href="SheCanFly.html" class="dropdown-item">She Can Fly</a></li>
+                            <li><a href="Swabhiman.html" class="dropdown-item">Swabhiman</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Contact Us</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="GetInTouch.html" class="dropdown-item">Get in Touch</a></li>
+                            <li><a href="Faq's.html" class="dropdown-item">FAQ's</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="main-content">
+        <!-- Hero Section -->
+        <div class="hero-section">
+            <img src="images/ke.jpg" class="hero-image" alt="Kashmir Earthquake">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <!-- Title Section -->
+        <div class="container mt-5">
+            <h1 class="main-title">Relief and Rehabilitation for Kashmir Earthquake Victims</h1>
+            <div class="title-underline"></div>
+        </div>
+
+        <!-- Content Sections -->
+        <div class="container mt-5">
+            <div class="content-box">
+                <p class="lead-text">The devastating earthquake in 2005, which took the lives of over 1400 people in
+                    Kashmir,
+                    India and nearly 80,000 in Pakistan, destroyed the lives of many as whole villages became homeless.
+                </p>
+
+                <div class="info-card">
+                    <p>Smile Foundation marched towards the northern tip of the country with resolute steps to help the
+                        victims
+                        of the quake, undeterred by its limited resources during that time.</p>
+                </div>
+
+                <div class="highlight-box">
+                    <p>After conducting a need assessment survey of the affected areas, it was realized that while many
+                        civic
+                        bodies and NGOs had extended help to the victims, a few villages remained cut-off from any
+                        relief because of
+                        their isolated and hazardous geographical locations.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Intervention Section -->
+        <div class="container mt-5">
+            <h2 class="section-title">INTERVENTION</h2>
+            <div class="title-underline"></div>
+            <div class="content-box">
+                <p class="lead-text">To cater to the immediate and basic needs of those affected by Cyclone Fani,
+                    Smile Foundation started relief operations in Puri, Khurda and Jagatsinghpur with support from
+                    a team of 100 volunteers and the gram panchayats.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer style="margin-top: 50px;">
+        <!-- First Footer Section -->
+        <div class="footer-container">
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">ABOUT US</h4>
+                <ul>
+                    <li><a href="PeopleBehindUs.html">People Behind Us</a></li>
+                    <li><a href="Impact.html">Impact</a></li>
+                    <li><a href="GoodGovernance.html">Good Governance</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">OUR WORK</h4>
+                <ul>
+                    <li><a href="Education.html">Education</a></li>
+                    <li><a href="Health.html">Health</a></li>
+                    <li><a href="WomenEmpowerment.html">Women Empowerment</a></li>
+                    <li><a href="DisasterResponse.html">Disaster Response</a></li>
+                    <li><a href="Adoption.html">Adoption</a></li>
+                    <li><a href="ChildrenWelfare.html">Children Welfare</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">CAMPAIGNS</h4>
+                <ul>
+                    <li><a href="ShikshaNaRuke.html">Shiksha Na Ruke</a></li>
+                    <li><a href="StepUpWithHealth.html">Step Up With Health</a></li>
+                    <li><a href="SheCanFly.html">She Can Fly</a></li>
+                    <li><a href="Swabhiman.html">Swabhiman</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">CONTACT US</h4>
+                <ul>
+                    <li><a href="GetInTouch.html">Get in Touch</a></li>
+                    <li><a href="Faq's.html">FAQ's</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Second Footer Section -->
+        <div class="footer-bottom">
+            <div class="footer-info">
+                <p><strong>Lakshya Foundation</strong></p>
+                <p>
+                    161 B/4, 3rd Floor, Gulmohar House, Yusuf Sarai Community Centre<br>
+                    New Delhi - 110049 Delhi, India
+                </p>
+                <p>
+                    Contact Us: Tel: +91-11-43123700 | E-mail: <a
+                        href="mailto:info@lakshyafoundation.org">info@lakshyafoundation.org</a>
+                </p>
+            </div>
+
+            <div class="social-media" style="margin-top: 150px;">
+                <a href="https://www.facebook.com/zarana.somani.7"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://x.com/home"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://www.youtube.com/@CRYChildRightsandYou"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.instagram.com/nishit_5002/?hl=en"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/nishit-somani-626a362a2/"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="newsletter">
+            <p>Subscribe to Our Newsletter</p>
+            <form class="footer-subscribe-form">
+                <input type="text" placeholder="Name" class="form-control"><br>
+                <input type="email" placeholder="Email" class="form-control"><br>
+                <input type="submit" value="Subscribe">
+            </form>
+        </div>
+    </footer>
+</body>
+
+</html>

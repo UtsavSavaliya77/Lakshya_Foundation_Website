@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        p {
+            font-size: 23px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        h1 {
+            font-weight: bold;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 50px;
+        }
+
+        h4 {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 26px;
+        }
+
+        .navbar {
+            background-color: #000 !important;
+        }
+
+        /* Add these new styles */
+        .content-section {
+            padding: 40px 0;
+        }
+
+        .intro-text {
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .registration-section {
+            background-color: #f8f9fa;
+            padding: 50px 0;
+            margin: 30px 0;
+        }
+
+        .registration-section h1 {
+            color: #2c3e50;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .card {
+            transition: transform 0.3s ease;
+            border: none;
+            border-radius: 10px;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-body {
+            padding: 25px;
+        }
+
+        .accordion-button {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 20px;
+        }
+
+        .accordion-body {
+            line-height: 1.8;
+            padding: 25px;
+        }
+
+        /* Replace card styles with info-box styles */
+        .info-box {
+            background: linear-gradient(145deg, #ffffff, #f0f0f0);
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+            border-radius: 15px;
+            padding: 25px;
+            height: 160px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .info-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: #2c3e50;
+            transition: width 0.3s ease;
+        }
+
+        .info-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .info-box:hover::before {
+            width: 8px;
+        }
+
+        .info-box p {
+            font-size: 16px;
+            color: #2c3e50;
+            margin: 0;
+        }
+
+        .registration-number {
+            color: #666;
+            font-size: 14px;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        h1{
+            font-weight:bold;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size:40px;
+        }
+        p {
+            font-size: 23px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        h1 {
+            font-weight: bold;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 50px;
+        }
+
+        h2,
+        h3 {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 30px;
+        }
+
+        h5 {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 30px;
+        }
+
+        h4 {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 26px;
+        }
+        
+.navbar{
+    background-color: black !important;
+    position: sticky !important;
+    left: 0% !important;   
+    top: 0 !important;
+    width: 100% !important;
+    z-index: 1000 !important;
+}
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: 100%;
+    overflow-y: auto;
+}
+a{
+    text-decoration: none !important;
+}   
+        body {
+            background-color: #f4f4f4;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div class="container justify-content-center d-block">
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#link">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="link">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="Home.html" class="navbar-brand">
+                            <img src="images/grp_logo.png" style="width:250px; height: 70px;" class="rounded-pill"></a>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">About Us</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="PeopleBehindUs.html" class="dropdown-item">People Behind Us</a></li>
+                            <li><a href="Impact.html" class="dropdown-item">Impact</a></li>
+                            <li><a href="GoodGovernance.html" class="dropdown-item">Good Governance</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Our Work</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="Education.html" class="dropdown-item">Education</a></li>
+                            <li><a href="Health.html" class="dropdown-item">Health</a></li>
+                            <li><a href="WomenEmpowerment.html" class="dropdown-item">Women Empowerment</a></li>
+                            <li><a href="DisasterResponse.html" class="dropdown-item">Disaster Response</a></li>
+                            <li><a href="Adoption.html" class="dropdown-item">Adoption</a></li>
+                            <li><a href="ChildrenWelfare.html" class="dropdown-item">Children Welfare</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Campaigns</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="ShikshaNaRuke.html" class="dropdown-item">Shiksha Na Ruke</a></li>
+                            <li><a href="StepUpWithHealth.html" class="dropdown-item">Step Up With Health</a></li>
+                            <li><a href="SheCanFly.html" class="dropdown-item">She Can Fly</a></li>
+                            <li><a href="Swabhiman.html" class="dropdown-item">Swabhiman</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Contact Us</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="GetInTouch.html" class="dropdown-item">Get in Touch</a></li>
+                            <li><a href="Faq's.html" class="dropdown-item">FAQ's</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-8 mt-5">
+                <p style="float:style;font-size:larger">Lakshya Foundation is a charitable organization dedicated to
+                    empowering tribal communities across approximately 15 villages. Their initiatives focus on key areas
+                    such as the right to education, land, forest resources, livelihood, and survival.
+                    <br>
+                    Additionally, the foundation has established the Lakshya Ethics Committee to independently assess
+                    ethical issues related to human subject research. This committee includes clinicians, social
+                    scientists, lawyers, and lay personnel, ensuring comprehensive oversight.
+                    <br>
+                    The foundation is registered as a Charitable Public Trust and holds registrations under Section 12A
+                    and Section 80G of the Income Tax Act, 1961, reflecting its compliance with legal and regulatory
+                    standards.
+                    <br>
+                </p>
+            </div>
+            <div class="col-sm-4 mt-4">
+                <img src="images/1.jpg" style="height:280px; width:280px; float:left; margin-left:60px;">
+            </div>
+        </div>
+    </div>
+    <div class="registration-section">
+        <div class="container">
+            <h1>REGISTRATION DETAILS</h1>
+            <section id="services" class="py-3">
+                <div class="row mt-4">
+                    <div class="col-md-4">
+                        <div class="info-box">
+                            <p>Lakshya Foundation is registered with the Income Tax Department under Section 12A. The
+                                said certificate is valid till AY 2026-27.</p>
+                            <div class="registration-number">Registration No: AACTS7973GE20212</div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="info-box">
+                            <p>Lakhsya Foundation is registered with the Ministry of Home Affairs Foreigners Division
+                                (FCRA Wing), the Government of India. The renewed certificate is valid till 01/04/2029.
+                            </p>
+                            <div class="registration-number">Registration No: 231660712</div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="info-box">
+                            <p>All contributions to lakshya Foundation are eligible for 50% tax exemption under Section
+                                80G of the Income Tax Act. The said certificate is valid till AY 2026-27.</p>
+                            <div class="registration-number">URN: AACTS7973GF20210</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+
+    <div class="container mt-4">
+        <h1 class="fw-bold">PRACTISING GOOD GOVERNANCE</h1>
+        <div class="accordion" id="governanceAccordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                        Making Policies & Decisions
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                    data-bs-parent="#governanceAccordion">
+                    <div class="accordion-body">
+                        Smile Foundation, from the inception itself, works on a delegated work environment. Each and
+                        every person in the organization is involved in the process of decision making in a
+                        scientifically designed system.
+                        Making Policy & Decision in the Foundation are done through a four tier system.
+                        <br>
+                        a. Departments & Divisions
+                        Monthly review meetings are held for each division and department regularly.
+                        <br>
+                        b. Executive Committee
+                        The Executive Committee manages the Foundation's operation directly and it reports to the Board
+                        of Advisors. Members of this committee are professionals working with Smile Foundation and it is
+                        mandatory to include a member from the Board of Advisors.
+                        The Executive Committee of Smile Foundation holds a meeting each Quarter (every three months)
+                        and looks after day to day management.
+                        <br>
+                        c. Advisory Body
+                        The Board of Advisors comprises of technically competent people from diverse backgrounds and
+                        expertise. The body is formed for a period of one year and a few independent members with
+                        eminence and reputation are nominated each year. Members of this board also meet once every
+                        Quarter.
+                        The Board of Advisors advises the Trustees of Smile Foundation, taking regular inputs from the
+                        Executive Committee.
+                        <br>
+                        d. Board of Trustees
+                        The Board of Trustees sets the vision and broad guidelines for the Foundation and ensures good
+                        governance in liaison with the Board of Advisors; although, the Board of Trustees is not
+                        involved in the day to day operation of Smile Foundation.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwo">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        Credibility Norms
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                    data-bs-parent="#governanceAccordion">
+                    <div class="accordion-body">
+                        Smile Foundation encourages its partners to follow Credibility norms for ensuring good
+                        governance in the development sector. Smile Foundation also follows norms of good governance
+                        itself. The Foundation strives to build capabilities of its grassroots NGO partners towards good
+                        governance. The Governance & Credibility System includes a systematic set of norms, which is
+                        administered and monitored by a qualified Company Secretary.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThree">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        Project Management & Monitoring System
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                    data-bs-parent="#governanceAccordion">
+                    <div class="accordion-body">
+                        The project management & monitoring system in Smile Foundation comprises of a systematic and
+                        well laid down processes. These are as follow –
+
+                        <br>
+                        <br>
+                        a) Selection of NGO Partners
+                        Partners are invited selection of partners for required locations under specified programme
+                        through advertisement in relevant forum, websites; and also through reference from credible
+                        partners as well as perennial 'submit a proposal' section in Smile Foundation website. Also,
+                        prospective partners keep on submitting proposals directly to the foundation round the year.
+                        Initial selection is done on these bases.
+                        <br>
+                        b) Desk Appraisal
+                        Prospective proposals are put through the desk appraisal process at respective programme
+                        divisions.
+                        <br>
+                        d) Monitoring
+                        Once a partner is selected under a particular programme, an MoU is signed, guidelines and
+                        initial trainings are imparted and the particular project is started. The project is put under a
+                        systematic and periodic monitoring system. The processes include the following steps:
+                        <br>
+                        i. Project Auditing ii. Activity report analysis iii. Field evaluation
+                        The process of project monitoring is followed by impact analysis, which is a done internally;
+                        and external evaluation, done by an external and professional agency.
+                        <br>
+                        e) Impact analysis
+                        <br>
+                        f) External evaluation
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFour">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                        Audit System
+                    </button>
+                </h2>
+                <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+                    data-bs-parent="#governanceAccordion">
+                    <div class="accordion-body">
+                        Smile Foundation has a four tier audit system to ensure that funds are utilized to the optimum
+                        level in an accountable manner.
+
+                        <br>
+                        <br>
+                        A. Internal & Process Audit System – This is conducted throughout the year in order to ensure
+                        accountability in the internal operation of the organisation
+                        Internal & Process Auditors Prashant Luthra & Co.
+                        (Chartered Accountant)
+                        <br>
+                        B. Statutory Audit– is held by the statutory auditor for finalization of balance sheet and
+                        statement of affairs. This is also done to comply with standard statutory norms.
+                        Statutory Auditor
+                        M.K. Kuchhal & Co.
+                        (Chartered Accountant)
+                        <br>
+                        C. External Evaluation:
+                        On the basis of need, impact and outcome of various welfare programmes of Smile Foundation are
+                        evaluated by external evaluation agencies having relevant experience on the subject. Various
+                        agencies who have done external evaluation are;
+                        KPMG
+                        INTRAC London
+                        PRIA
+                        India Development Foundation
+                        Utrecht University, The Netherlands
+                        <br>
+                        D. Governance Compliance Certification: S. Behera & Co. (Company Secretaries)
+                        Audit reports are discussed with the Board of Trustees, Advisory Body and the Executive
+                        Committee to take suitable and necessary steps if required.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFive">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                        Use of Technology for Good Governance
+                    </button>
+                </h2>
+                <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive"
+                    data-bs-parent="#governanceAccordion">
+                    <div class="accordion-body">
+                        <br>
+                        a) Online Monitoring System:
+                        Smile Foundation advocates use of technology for ensuring impartial monitoring and to cut down
+                        over head cost. Smile Foundation has already started the system in a few of its national level
+                        programmes. Gradually, all its projects will be compatible with this system. The biggest
+                        challenges so far have been lack of access to technology in remote project areas and lack of
+                        working knowledge among grassroots NGO partners. The Foundation is taking up the task of
+                        building capacities of all its NGO partners and project staffs. Two separate and customized
+                        monitoring systems have been developed for 50 Smile Twin e-Learning Programme (STeP) centres and
+                        41 Mission Education projects across India.
+
+                        <br>
+                        <br>
+                        b) Beneficiaries Management System
+                        A successful beneficiary management system is operational across 100 projects in 21 states of
+                        India. This technology is helping Smile Foundation in tracking the progress and development of
+                        all the beneficiaries in two major national level programmes as of now.
+                        <br>
+                        <br>
+                        c) Microsoft Groove – the decision making software
+                        Smile Foundation practises participatory and democratic decision making process, which involves
+                        all possible professionals in the organisation.Microsoft Groove software is operational,
+                        connecting all major offices and divisions, since last one year.
+                        <br>
+                        <br>
+                        d) Management Information System (MIS)
+                        A monthly MIS is prepared and analyzed by the MIS Officers and it is submitted and discussed in
+                        Executive Committee meetings for assessing the operational activities and to do future planning.
+                        <br>
+                        <br>
+                        e) Accounting System
+                        With increasing use of relevant technology in each division and department, along with projects,
+                        both quantitative and qualitative MIS are managed technologically. The Accounts Team of Smile
+                        Foundation consists of competent and qualified accounts professionals. The accounts are
+                        maintained on daily basis through advanced and updated computerized systems. The same is also
+                        analyzed and checked periodically by the internal control system and Internal Auditor, in
+                        compliance with standardized HR and Management Policy.
+                        <br>
+                        <br>
+                        f) Future Technology
+                        Smile Foundation is exploring various technologies like GPS (Global Positioning System) to track
+                        and to do real time monitoring of all Smile on Wheels projects, its national mobile hospital
+                        programme. Next in line is also video conferencing system which would eventually connect all
+                        Smile Foundation offices and centres. It will facilitate decision making, monitoring, optimum
+                        involvement of all stake holders – including supporters, capacity building and training etc.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingSix">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                        People Management
+                    </button>
+                </h2>
+                <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix"
+                    data-bs-parent="#governanceAccordion">
+                    <div class="accordion-body">
+                        Our people are our assets.
+                        Smile Foundation believes in a democratic and participatory work culture.
+                        Appraisal and review system is conducted twice a year in a democratic way to identify the future
+                        leaders of the organization.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <footer style="margin-top: 50px;">
+        <!-- First Footer Section -->
+        <div class="footer-container">
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">ABOUT US</h4>
+                <ul>
+                    <li><a href="PeopleBehindUs.html">People Behind Us</a></li>
+                    <li><a href="Impact.html">Impact</a></li>
+                    <li><a href="GoodGovernance.html">Good Governance</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">OUR WORK</h4>
+                <ul>
+                    <li><a href="Education.html">Education</a></li>
+                    <li><a href="Health.html">Health</a></li>
+                    <li><a href="WomenEmpowerment.html">Women Empowerment</a></li>
+                    <li><a href="DisasterResponse.html">Disaster Response</a></li>
+                    <li><a href="Adoption.html">Adoption</a></li>
+                    <li><a href="ChildrenWelfare.html">Children Welfare</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">CAMPAIGNS</h4>
+                <ul>
+                    <li><a href="ShikshaNaRuke.html">Shiksha Na Ruke</a></li>
+                    <li><a href="StepUpWithHealth.html">Step Up With Health</a></li>
+                    <li><a href="SheCanFly.html">She Can Fly</a></li>
+                    <li><a href="Swabhiman.html">Swabhiman</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">CONTACT US</h4>
+                <ul>
+                    <li><a href="GetInTouch.html">Get in Touch</a></li>
+                    <li><a href="Faq's.html">FAQ's</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-info">
+                <p><strong>Lakshya Foundation</strong></p>
+                <p>
+                    161 B/4, 3rd Floor, Gulmohar House, Yusuf Sarai Community Centre<br>
+                    New Delhi - 110049 Delhi, India
+                </p>
+                <p>
+                    Contact Us: Tel: +91-11-43123700 | E-mail: <a
+                            href="mailto:info@lakshyafoundation.org">info@lakshyafoundation.org</a>
+                </p>
+            </div>
+
+            <div class="social-media" style="margin-top: 150px;">
+                <a href="https://www.facebook.com/zarana.somani.7"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://x.com/home"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://www.youtube.com/@CRYChildRightsandYou"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.instagram.com/nishit_5002/?hl=en"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/nishit-somani-626a362a2/"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="newsletter">
+            <p>Subscribe to Our Newsletter</p>
+            <form class="footer-subscribe-form">
+                <input type="text" placeholder="Name" class="form-control"><br>
+                <input type="email" placeholder="Email" class="form-control"><br>
+                <input type="submit" value="Subscribe">
+            </form>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="adoption.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        .navbar {
+            background-color: black !important;
+            position: sticky !important;
+            left: 0% !important;
+            top: 0 !important;
+            width: 100% !important;
+            z-index: 1000 !important;
+        }
+
+        html,
+        body {
+            max-width: 100%;
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            height: 100%;
+            overflow-y: auto;
+        }
+
+        a {
+            text-decoration: none !important;
+        }
+        .carousel-container {
+            width: 80%;
+            max-width: 1000px;
+            height: 300px;
+            overflow: hidden;
+            position: relative;
+            border-radius: 10px;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+            background: #d0e7e4;
+            margin: 50px auto;
+        }
+
+        .carousel-wrapper {
+            display: flex;
+            width: 400%;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .carousel-slide {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: start;
+            gap: 20px;
+            padding: 30px;
+            flex-shrink: 0;
+            box-sizing: border-box;
+        }
+
+        .profile-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .text-content {
+            flex: 1;
+        }
+
+        .name {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .role {
+            font-size: 16px;
+            font-weight: bold;
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            font-size: 14px;
+            color: #333;
+        }
+
+        .dots {
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .dot {
+            height: 12px;
+            width: 12px;
+            margin: 0 5px;
+            background-color: #bbb;
+            border-radius: 50%;
+            display: inline-block;
+            transition: background-color 0.3s ease;
+        }
+
+        .active {
+            background-color: #333;
+        }
+
+        .about-section {
+            padding: 60px 0;
+            background-color: #f8f9fa;
+        }
+
+        .about-title {
+            text-align: center;
+            color: #333;
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .about-cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            justify-content: center;
+        }
+
+        .about-card {
+            flex: 1;
+            min-width: 300px;
+            max-width: 400px;
+            padding: 25px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .about-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .card-header i {
+            font-size: 24px;
+            color: #ff6b6b;
+            margin-right: 15px;
+        }
+
+        .card-header h3 {
+            color: #333;
+            font-size: 1.4rem;
+            margin: 0;
+        }
+
+        .about-card p {
+            color: #666;
+            line-height: 1.6;
+            margin: 0;
+            font-size: 1rem;
+        }
+
+        .smilians-section {
+            padding: 60px 0;
+            background-color: #f8f9fa;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #333;
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            font-weight: 600;
+        }
+
+        .image-grid {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .image-card {
+            flex: 0 1 350px;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .image-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .action-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .image-caption {
+            padding: 15px;
+            text-align: center;
+            font-size: 1.1rem;
+            color: #333;
+            background: white;
+        }
+
+        .testimonials-section {
+            padding: 60px 0;
+            background-color: white;
+        }
+
+        .testimonial-slider {
+            max-width: 800px;
+            margin: 0 auto;
+            overflow: hidden;
+            position: relative;
+            padding: 20px 0;
+        }
+
+        .testimonial-wrapper {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+
+        .testimonial-card {
+            min-width: 100%;
+            padding: 30px;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            background-color: #f8f9fa;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .testimonial-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .testimonial-content {
+            flex: 1;
+        }
+
+        .testimonial-content h3 {
+            color: #333;
+            font-size: 1.4rem;
+            margin-bottom: 5px;
+        }
+
+        .position {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+
+        .quote {
+            color: #444;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .testimonial-dots {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 20px;
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: #ddd;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .dot.active {
+            background-color: #666;
+        }
+
+        .hover-enabled {
+            transition: transform 0.3s ease;
+        }
+
+        .image-card:hover .hover-enabled {
+            transform: scale(1.05);
+        }
+
+        .image-card:hover .action-img {
+            transform: none;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div class="container justify-content-center d-block">
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#link">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="link">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="Home.html" class="navbar-brand">
+                            <img src="images/grp_logo.png" style="width:250px; height: 70px;" class="rounded-pill"></a>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">About Us</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="PeopleBehindUs.html" class="dropdown-item">People Behind Us</a></li>
+                            <li><a href="Impact.html" class="dropdown-item">Impact</a></li>
+                            <li><a href="GoodGovernance.html" class="dropdown-item">Good Governance</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Our Work</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="Education.html" class="dropdown-item">Education</a></li>
+                            <li><a href="Health.html" class="dropdown-item">Health</a></li>
+                            <li><a href="WomenEmpowerment.html" class="dropdown-item">Women Empowerment</a></li>
+                            <li><a href="DisasterResponse.html" class="dropdown-item">Disaster Response</a></li>
+                            <li><a href="Adoption.html" class="dropdown-item">Adoption</a></li>
+                            <li><a href="ChildrenWelfare.html" class="dropdown-item">Children Welfare</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Campaigns</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="ShikshaNaRuke.html" class="dropdown-item">Shiksha Na Ruke</a></li>
+                            <li><a href="StepUpWithHealth.html" class="dropdown-item">Step Up With Health</a></li>
+                            <li><a href="SheCanFly.html" class="dropdown-item">She Can Fly</a></li>
+                            <li><a href="Swabhiman.html" class="dropdown-item">Swabhiman</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Contact Us</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="GetInTouch.html" class="dropdown-item">Get in Touch</a></li>
+                            <li><a href="Faq's.html" class="dropdown-item">FAQ's</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="demo" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+        <div class="carousel-indicators">
+            <button data-bs-target="#demo" data-bs-slide-to="0" class="active bg-warning"></button>
+            <button data-bs-target="#demo" data-bs-slide-to="1" class="bg-warning"></button>
+            <button data-bs-target="#demo" data-bs-slide-to="2" class="bg-warning"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/(1).jpg" style="width:100%; height:500px">
+            </div>
+            <div class="carousel-item">
+                <img src="images/(2).jpg" style="width:100%; height:500px">
+            </div>
+            <div class="carousel-item">
+                <img src="images/(3).jpg" style="width:100%; height:500px">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <div class="about-section">
+        <div class="container">
+            <h1 class="about-title">PEOPLE BEHIND US</h1>
+            <div class="about-cards">
+                <div class="about-card">
+                    <div class="card-header">
+                        <i class="fas fa-users"></i>
+                        <h3>Our Team</h3>
+                    </div>
+                    <p>The Smile Team comprises individuals from different walks of life who unite with diverse
+                        experiences to work toward a shared mission. The team consists of social workers, MBAs,
+                        chartered accountants, corporate professionals, consultants, and PR professionals,
+                        all contributing their expertise.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-header">
+                        <i class="fas fa-handshake"></i>
+                        <h3>Our Values</h3>
+                    </div>
+                    <p>Lakshya Foundation's core values align individual thought and action, driving their commitment
+                        to social change. The organization fosters a culture of collaboration and purpose, ensuring
+                        freedom to deliver quality work.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-header">
+                        <i class="fas fa-heart"></i>
+                        <h3>Our Growth</h3>
+                    </div>
+                    <p>At Lakshya Foundation, personal growth is just as important as professional success.
+                        The foundation values both individual and collective achievements, ensuring that each journey
+                        is personally rewarding and professionally enriching.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="smilians-section">
+        <div class="container">
+            <h1 class="section-title">SMILIANS IN ACTION</h1>
+            <div class="image-grid">
+                <div class="image-card">
+                    <img src="images/p1.jpg" alt="Smilians at Work" class="action-img hover-enabled">
+                    <div class="image-caption">Education Initiatives</div>
+                </div>
+                <div class="image-card">
+                    <img src="images/p2.jpg" alt="Smilians at Work" class="action-img hover-enabled">
+                    <div class="image-caption">Community Service</div>
+                </div>
+                <div class="image-card">
+                    <img src="images/p3.jpg" alt="Smilians at Work" class="action-img hover-enabled">
+                    <div class="image-caption">Healthcare Programs</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="testimonials-section">
+        <div class="container">
+            <h1 class="section-title">WHAT PEOPLE SAY</h1>
+            <div class="testimonial-slider">
+                <div class="testimonial-wrapper">
+                    <div class="testimonial-card">
+                        <i class="fa-solid fa-user" style="color: black;"></i>
+                        <div class="testimonial-content">
+                            <h3>Utsav Savaliya</h3>
+                            <p class="position">Former Manager – Alliances & Institutional Relations</p>
+                            <p class="quote">My experience with lakshya Foundation has been extremely enriching in Developing strategic partnerships, strengthened institutional relations, and fostered collaborations to support the foundation’s mission and growth</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <i class="fa-solid fa-user" style="color: black;"></i>
+                        <div class="testimonial-content">
+                            <h3>Aditi Chaturvedi</h3>
+                            <p class="position">Former Manager – Communication</p>
+                            <p class="quote">As a Former Manager in lakshya Foundation I Led communication strategies, managed public relations, and strengthened stakeholder engagement to enhance the foundation’s visibility and impact."</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <i class="fa-solid fa-user" style="color: black;"></i>
+                        <div class="testimonial-content">
+                            <h3>Sankit Patel</h3>
+                            <p class="position">Former AGM – Programmes</p>
+                            <p class="quote">As a former Assistant General Manager (AGM) at ENGO Foundation, I contributed to strategic planning, operational management, and organizational growth. My role involved overseeing key initiatives, ensuring efficient workflow, and collaborating with teams to drive impactful social and environmental projects.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <i class="fa-solid fa-user" style="color: black;"></i>
+                        <div class="testimonial-content">
+                            <h3>Jency Desai</h3>
+                            <p class="position">Former Director – Development</p>
+                            <p class="quote">As a former Director at ENGO Foundation, I provided strategic leadership, guided key initiatives, and ensured the organization's mission was effectively executed. My role involved decision-making, stakeholder collaboration, and driving sustainable growth in social and environmental projects.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <i class="fa-solid fa-user" style="color: black;"></i>
+                        <div class="testimonial-content">
+                            <h3>Nishit Somani</h3>
+                            <p class="position">Former Director – Development</p>
+                            <p class="quote">As a former Director at lakshya Foundation I Led strategic initiatives, managed operations, and fostered partnerships to drive the foundation’s mission and impact, ensuring sustainable growth and effective project execution.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer style="margin-top: 50px;">
+        <!-- First Footer Section -->
+        <div class="footer-container">
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">ABOUT US</h4>
+                <ul>
+                    <li><a href="PeopleBehindUs.html">People Behind Us</a></li>
+                    <li><a href="Impact.html">Impact</a></li>
+                    <li><a href="GoodGovernance.html">Good Governance</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">OUR WORK</h4>
+                <ul>
+                    <li><a href="Education.html">Education</a></li>
+                    <li><a href="Health.html">Health</a></li>
+                    <li><a href="WomenEmpowerment.html">Women Empowerment</a></li>
+                    <li><a href="DisasterResponse.html">Disaster Response</a></li>
+                    <li><a href="Adoption.html">Adoption</a></li>
+                    <li><a href="ChildrenWelfare.html">Children Welfare</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">CAMPAIGNS</h4>
+                <ul>
+                    <li><a href="ShikshaNaRuke.html">Shiksha Na Ruke</a></li>
+                    <li><a href="StepUpWithHealth.html">Step Up With Health</a></li>
+                    <li><a href="SheCanFly.html">She Can Fly</a></li>
+                    <li><a href="Swabhiman.html">Swabhiman</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">CONTACT US</h4>
+                <ul>
+                    <li><a href="GetInTouch.html">Get in Touch</a></li>
+                    <li><a href="Faq's.html">FAQ's</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Second Footer Section -->
+        <div class="footer-bottom">
+            <div class="footer-info">
+                <p><strong>Lakshya Foundation</strong></p>
+                <p>
+                    161 B/4, 3rd Floor, Gulmohar House, Yusuf Sarai Community Centre<br>
+                    New Delhi - 110049 Delhi, India
+                </p>
+                <p>
+                    Contact Us: Tel: +91-11-43123700 | E-mail: <a
+                        href="mailto:info@lakshyafoundation.org">info@lakshyafoundation.org</a>
+                </p>
+            </div>
+
+            <div class="social-media" style="margin-top: 150px;">
+                <a href="https://www.facebook.com/zarana.somani.7"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://x.com/home"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://www.youtube.com/@CRYChildRightsandYou"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.instagram.com/nishit_5002/?hl=en"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/nishit-somani-626a362a2/"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="newsletter">
+            <p>Subscribe to Our Newsletter</p>
+            <form class="footer-subscribe-form">
+                <input type="text" placeholder="Name" class="form-control"><br>
+                <input type="email" placeholder="Email" class="form-control"><br>
+                <input type="submit" value="Subscribe">
+            </form>
+        </div>
+    </footer>
+
+    <script>
+        let currentIndex = 0;
+        const testimonials = document.querySelectorAll(".testimonial-card");
+        const wrapper = document.querySelector(".testimonial-wrapper");
+        const dots = document.querySelectorAll(".dot");
+
+        function updateTestimonials() {
+            currentIndex = (currentIndex + 1) % testimonials.length;
+            wrapper.style.transform = `translateX(-${currentIndex * 100}%)`;
+            dots.forEach((dot, index) => {
+                dot.classList.toggle("active", index === currentIndex);
+            });
+        }
+
+        setInterval(updateTestimonials, 3000);
+    </script>
+</body>
+
+</html>

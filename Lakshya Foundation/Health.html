@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .abc {
+            margin-bottom: 40px;
+            margin-top: 25px;
+        }
+
+        .navbar {
+            background-color: black !important;
+            position: sticky !important;
+            left: 0% !important;
+            top: 0 !important;
+            width: 100% !important;
+            z-index: 990 !important;
+        }
+
+        body {
+            margin-top: 100px;
+        }
+
+        html,
+        body {
+            max-width: 100%;
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            height: 100%;
+            overflow-y: auto;
+        }
+
+        a {
+            text-decoration: none !important;
+        }
+
+        h1 {
+            font-weight: bold;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 40px;
+        }
+
+        p {
+            font-size: 23px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        h1 {
+            font-weight: bold;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 50px;
+        }
+
+        h2,
+        h3 {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 30px;
+        }
+
+        h5 {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 30px;
+        }
+
+        h4 {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 26px;
+        }
+
+        .section-title {
+            color: #333;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .section-text {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .info-list {
+            margin-top: 30px;
+        }
+
+        .info-item {
+            margin-bottom: 25px;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+        }
+
+        .info-item h4 {
+            color: #444;
+            margin-bottom: 10px;
+        }
+
+        .info-item p {
+            color: #666;
+            margin-bottom: 0;
+        }
+
+        .services-list {
+            display: grid;
+            gap: 15px;
+        }
+
+        .service-item {
+            padding: 15px;
+            background-color: #f5f5f5;
+            border-left: 4px solid #63458b;
+            font-size: 18px;
+            color: #444;
+        }
+
+        @media screen and (max-width: 428px) {
+
+            /* General text adjustments */
+            h1 {
+                font-size: 32px !important;
+            }
+
+            h2,
+            h3 {
+                font-size: 24px !important;
+            }
+
+            h4 {
+                font-size: 20px !important;
+            }
+
+            p {
+                font-size: 16px !important;
+            }
+
+            /* Section spacing */
+            .container {
+                padding: 15px;
+                margin-top: 20px !important;
+            }
+
+            /* Why Healthcare is Needed section */
+            .info-item {
+                padding: 12px;
+                margin-bottom: 15px;
+            }
+
+            /* What We Do section */
+            .services-list {
+                gap: 10px;
+            }
+
+            .service-item {
+                padding: 12px;
+                font-size: 16px;
+            }
+
+            /* Our Interventions section */
+            .nav-tabs {
+                flex-wrap: wrap;
+            }
+
+            .nav-tabs .nav-item {
+                width: 100%;
+                margin-bottom: 5px;
+            }
+
+            .nav-link {
+                text-align: center;
+                padding: 8px;
+            }
+
+            /* Impact section */
+            .impact-numbers {
+                text-align: center;
+            }
+
+            .impact-numbers h1 {
+                font-size: 40px !important;
+            }
+
+            .impact-numbers p {
+                font-size: 18px !important;
+            }
+
+            /* Reach & Presence section */
+            .card {
+                margin-bottom: 15px;
+            }
+
+            .card img {
+                max-height: 150px;
+            }
+
+            /* Footer adjustments */
+            .footer-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-column {
+                width: 100%;
+                margin-bottom: 20px;
+            }
+
+            .footer-bottom {
+                text-align: center;
+            }
+
+            .social-media {
+                margin-top: 20px;
+            }
+
+            .newsletter {
+                padding: 15px;
+            }
+
+            .footer-subscribe-form input {
+                width: 100%;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div class="container justify-content-center d-block">
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#link">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="link">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="Home.html" class="navbar-brand">
+                            <img src="images/grp_logo.png" style="width:250px; height: 70px;" class="rounded-pill"></a>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">About Us</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="PeopleBehindUs.html" class="dropdown-item">People Behind Us</a></li>
+                            <li><a href="Impact.html" class="dropdown-item">Impact</a></li>
+                            <li><a href="GoodGovernance.html" class="dropdown-item">Good Governance</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Our Work</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="Education.html" class="dropdown-item">Education</a></li>
+                            <li><a href="Health.html" class="dropdown-item">Health</a></li>
+                            <li><a href="WomenEmpowerment.html" class="dropdown-item">Women Empowerment</a></li>
+                            <li><a href="DisasterResponse.html" class="dropdown-item">Disaster Response</a></li>
+                            <li><a href="Adoption.html" class="dropdown-item">Adoption</a></li>
+                            <li><a href="ChildrenWelfare.html" class="dropdown-item">Children Welfare</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Campaigns</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="ShikshaNaRuke.html" class="dropdown-item">Shiksha Na Ruke</a></li>
+                            <li><a href="StepUpWithHealth.html" class="dropdown-item">Step Up With Health</a></li>
+                            <li><a href="SheCanFly.html" class="dropdown-item">She Can Fly</a></li>
+                            <li><a href="Swabhiman.html" class="dropdown-item">Swabhiman</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Contact Us</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="GetInTouch.html" class="dropdown-item">Get in Touch</a></li>
+                            <li><a href="Faq's.html" class="dropdown-item">FAQ's</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container mt-4">
+        <h1 class="section-title">WHY HEALTHCARE IS NEEDED?</h1>
+        <p class="section-text">Healthcare is a vital focus area as it profoundly influences the well-being,
+            productivity, and quality of life within communities. By advocating for equitable access to medical
+            services. With more than 65% of the population residing in rural areas with a smaller share of the overall
+            healthcare infrastructure, and the urban slum dwellers prioritising everyday survival over healthcare,
+            uneven distribution and lack of awareness also limit the uptake of existing healthcare services.</p>
+
+        <div class="info-list">
+            <div class="info-item">
+                <h4>Raising Awareness and Educating Communities</h4>
+                <p>Informative content about preventive care, common illnesses, and healthy living empowers individuals
+                    to take proactive steps for their well-being. Education reduces the prevalence of preventable
+                    diseases, ultimately enhancing community health.</p>
+            </div>
+
+            <div class="info-item">
+                <h4>Aligning with Global Goals</h4>
+                <p>Healthcare programs align with global initiatives like the United Nations' Sustainable Development
+                    Goal 3: "Good Health and Well-Being." This alignment enhances the relevance of NGO efforts and
+                    amplifies their impact globally.</p>
+            </div>
+
+            <div class="info-item">
+                <h4>Demonstrating Tangible Impacts</h4>
+                <p>Showcasing achievements such as reduced mortality rates or improved sanitation demonstrates the
+                    success of healthcare initiatives. This transparency builds trust and credibility among
+                    stakeholders.</p>
+            </div>
+
+            <div class="info-item">
+                <h4>Responding to Crises</h4>
+                <p>During emergencies like pandemics or natural disasters, NGOs play a critical role in spreading
+                    awareness and providing healthcare support. Timely content helps mobilize resources and guide
+                    affected communities.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-5">
+        <h1 class="section-title">WHAT WE DO</h1>
+        <p class="section-text">We are committed to transforming lives by addressing critical healthcare challenges
+            and ensuring that everyone, regardless of their circumstances, has access to quality medical care and
+            essential health resources. Our work is grounded in compassion, innovation, and collaboration, focusing on
+            the following key areas:</p>
+
+        <div class="services-list">
+            <div class="service-item">Healthcare Access and Outreach</div>
+            <div class="service-item">Health Education and Awareness</div>
+            <div class="service-item">Maternal and Child Health</div>
+            <div class="service-item">Crisis Response and Emergency Relief</div>
+            <div class="service-item">Chronic Disease Management and Mental Health Support</div>
+            <div class="service-item">Capacity Building and Training</div>
+            <div class="service-item">Advocacy and Policy Influence</div>
+        </div>
+    </div>
+
+    <br>
+    <br>
+    <br>
+
+    <div class="container mt-3">
+        <h2 class="h">OUR INTERVENTIONS</h2>
+        <br>
+        <div class="container">
+            <ul class="nav nav-tabs">
+                <li class="nav-item"><a class="nav-link active" data-bs-toggle="tab" href="#demo"> MOBILE HEALTHCARE</a>
+                </li>
+                <li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#demo1"> TELEMEDICINE </a></li>
+                <li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#demo2"> STATIC CLINICS</a></li>
+                <li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#demo3">HEALTH CAMPS </a></li>
+                <li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#demo4"> GOVT. CONVERGANCE </a></li>
+            </ul>
+        </div>
+        <div class="tab-content">
+            <div id="demo" class="container tab-pane active">
+                <img src="images/Mobile-Healthcare.jpg" alt="" class="img2" />
+                <p class="mx-auto-d-block">Reaching the unreached through fully-equipped Mobile Healthcare Units staffed
+                    with doctors and paramedics, providing OPD services, point-of-care test facilities and medicines</p>
+            </div>
+
+            <div id="demo1" class="container tab-pane fade">
+                <img src="images/tele-medicine-icon-150x150.jpg" alt="" class="img2" />
+                <p class="mx-auto-d-block"> Connecting people from remote rural areas with doctors for specialized
+                    healthcare from nearby urban health centres, through e-Health Kiosks and Telemedicine Centres
+                    staffed with paramedics</p>
+            </div>
+
+            <div id="demo2" class="container tab-pane fade">
+                <img src="images/static-clinie.jpg" alt="" class="img2" />
+                <p class="mx-auto-d-block"> Creating accessible static healthcare centres in remote rural communities
+                    providing OPD, medicines, point of care test facilities and counseling, with focus on Physiotherapy
+                    Services</p>
+            </div>
+
+            <div id="demo3" class="container tab-pane fade">
+                <img src="images/health-camps.jpg" alt="" class="img2" />
+                <p class="mx-auto-d-block">Providing need-based healthcare services to specific target groups through
+                    standalone health camps with specialized doctors, point of care tests, and sometimes surgical
+                    facilities</p>
+            </div>
+
+            <div id="demo4" class="container tab-pane fade">
+                <img src="images/Govt-convergence-icon-.jpg" alt="" class="img2" />
+                <p class="mx-auto-d-block">Enhancing reach and capacity of Government Health Centres by integrating
+                    telemedicine at sub-centres, training of frontline workers and upgradation of PHCs</p>
+            </div>
+
+        </div>
+    </div>
+    <div class="container mt-5">
+        <h1>IMPACT</h1>
+        <img src="images/h1.jpg" style="float:left; height:300px; width:450px;">
+        <div style="display: flex; padding-left:5%;">
+            <div>
+                <h1 style="color:#89aad2; font-size:50px;">120,000+</h1>
+                <p style="font-size:25px;">
+                    children received quality education
+                </p>
+                <h1 style="color:#89aad2; font-size:50px; margin-top: 50px;">44,000+</h1>
+                <p style="font-size:25px;">
+                    children received vocational training
+                </p>
+            </div>
+            <div>
+                <div>
+                    <h1 style="color:#89aad2; font-size:50px;">2,000+</h1>
+                    <p style="font-size:25px;">
+                        children received scholarship support
+                    </p>
+                    <h1 style="color:#89aad2; font-size:50px; margin-top: 50px;">2100+</h1>
+                    <p style="font-size:25px;">
+                        children benefitted through infrastructure support
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image-container">
+            <div>
+                <h3 style="margin-top:7% ; font-family:Arial; font-weight:bold">REACH & PRESENCE</h3>
+                <div class="card" style="float: left;">
+                    <img src="images/1.jpg">
+                    <p>700+ Villages & Slums</p>
+
+                </div>
+                <div class="card " style="float: left;">
+                    <img src="images/14.jpg">
+                    <p class="abc">58 projects</p>
+                </div>
+                <div class="card" style="float: left;">
+                    <img src="images/58.jpg">
+                    <p>14 Aspirational Districts</p>
+                    <!-- <p>Lorem, ipsum dolor.
+                    </p> -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer style="margin-top: 450px;">
+        <!-- First Footer Section -->
+        <div class="footer-container">
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">ABOUT US</h4>
+                <ul>
+                    <li><a href="PeopleBehindUs.html">People Behind Us</a></li>
+                    <li><a href="Impact.html">Impact</a></li>
+                    <li><a href="GoodGovernance.html">Good Governance</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">OUR WORK</h4>
+                <ul>
+                    <li><a href="Education.html">Education</a></li>
+                    <li><a href="Health.html">Health</a></li>
+                    <li><a href="WomenEmpowerment.html">Women Empowerment</a></li>
+                    <li><a href="DisasterResponse.html">Disaster Response</a></li>
+                    <li><a href="Adoption.html">Adoption</a></li>
+                    <li><a href="ChildrenWelfare.html">Children Welfare</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">CAMPAIGNS</h4>
+                <ul>
+                    <li><a href="ShikshaNaRuke.html">Shiksha Na Ruke</a></li>
+                    <li><a href="StepUpWithHealth.html">Step Up With Health</a></li>
+                    <li><a href="SheCanFly.html">She Can Fly</a></li>
+                    <li><a href="Swabhiman.html">Swabhiman</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">CONTACT US</h4>
+                <ul>
+                    <li><a href="GetInTouch.html">Get in Touch</a></li>
+                    <li><a href="Faq's.html">FAQ's</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-info">
+                <p><strong>Lakshya Foundation</strong></p>
+                <p>
+                    161 B/4, 3rd Floor, Gulmohar House, Yusuf Sarai Community Centre<br>
+                    New Delhi - 110049 Delhi, India
+                </p>
+                <p>
+                    Contact Us: Tel: +91-11-43 123700 | E-mail: <a
+                        href="mailto:info@lakshyafoundation.org">info@lakshyafoundation.org</a>
+                </p>
+            </div>
+
+            <div class="social-media" style="margin-top: 150px;">
+                <a href="https://www.facebook.com/zarana.somani.7"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://x.com/home"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://www.youtube.com/@CRYChildRightsandYou"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.instagram.com/nishit_5002/?hl=en"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/nishit-somani-626a362a2/"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="newsletter">
+            <p>Subscribe to Our Newsletter</p>
+            <form class="footer-subscribe-form">
+                <input type="text" placeholder="Name" class="form-control"><br>
+                <input type="email" placeholder="Email" class="form-control"><br>
+                <input type="submit" value="Subscribe">
+            </form>
+        </div>
+    </footer>
+</body>
+
+</html>

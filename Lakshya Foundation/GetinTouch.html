@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+         /* h1{
+            font-weight:bold;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size:40px;
+        }
+        p {
+            font-size: 23px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        h1 {
+            font-weight: bold;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 50px;
+        }
+
+        h2,
+        h3 {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 30px;
+        }
+
+        h5 {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 30px;
+        }
+
+        h4 {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 26px;
+        } */
+.footer-info p{
+    
+            font-size: 23px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.navbar{
+    background-color: black !important;
+    position: sticky !important;
+    left: 0% !important;   
+    top: 0 !important;
+    width: 100% !important;
+    z-index: 1000 !important;
+}
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: 100%;
+    overflow-y: auto;
+}
+a{
+    text-decoration: none !important;
+}   
+        body {
+            background-color: #f4f4f4;
+        }
+        nav{
+            background-color: black;
+        }
+        .navbar{
+            background-color: #000 !important;
+
+        }
+        .get-in-touch-container {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            padding: 40px;
+            margin-top: 50px;
+        }
+
+        .get-in-touch-container h2 {
+            color: #333;
+            margin-bottom: 30px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .form-label {
+            font-weight: 600;
+            color: #555;
+        }
+
+        .form-control {
+            border-radius: 5px;
+            border-color: #ddd;
+            padding: 12px;
+        }
+
+        .form-control:focus {
+            border-color: #007bff;
+            box-shadow: 0 0 0 0.2rem rgba(0,123,255,.25);
+        }
+
+        .btn-primary {
+            background-color: #007bff;
+            border: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #0056b3;
+            transform: translateY(-2px);
+        }
+
+        .contact-details {
+            background-color: #f8f9fa;
+            border-radius: 10px;
+            padding: 30px;
+            height: 100%;
+        }
+        .contact-details i{
+            color: black;
+        }
+        .contact-details h4 {
+            color: #333;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .contact-details p {
+            margin-bottom: 15px;
+            color: #666;
+        }
+
+        .social-buttons .btn {
+            margin-right: 10px;
+            margin-bottom: 10px;
+        }
+        .social-buttons i {
+            color: white;
+        }
+        
+        .contact-section {
+            background-color: #f8f9fa;
+            padding: 50px 0;
+        }
+        
+        .contact-info-box {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .contact-info-box h4 {
+            color: #535455;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+        
+        .regional-office {
+            margin-bottom: 20px;
+            padding: 15px;
+            background-color: #f1f3f5;
+            border-radius: 8px;
+        }
+        
+        .map-responsive {
+            overflow: hidden;
+            padding-bottom: 56.25%;
+            position: relative;
+            height: 0;
+        }
+        
+        .map-responsive iframe {
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 100%;
+            position: absolute;
+        }
+        
+        .nav-tabs {
+            border-bottom: 2px solid #007bff;
+        }
+        
+        .nav-tabs .nav-link {
+            border: none;
+            transition: all 0.3s ease;
+            color: #333;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .nav-tabs .nav-link.active {
+            background-color: #007bff;
+            color: white;
+            border-radius: 5px 5px 0 0;
+            opacity: 1;
+        }
+        
+        .regional-office-content {
+            background-color: white;
+            border-radius: 0 0 10px 10px;
+            padding: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .contact-detail {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .contact-detail i {
+            color: #007bff;
+            margin-right: 15px;
+            width: 25px;
+            text-align: center;
+            font-size: 1.2em;
+        }
+        
+        .contact-detail-label {
+            font-weight: 500;
+            color: #495057;
+            margin-right: 10px;
+        }
+
+        /* iPhone 14 Pro Max Specific Media Query */
+        @media only screen 
+        and (device-width: 430px) 
+        and (device-height: 932px) 
+        and (-webkit-device-pixel-ratio: 3) {
+            /* Navigation Tabs */
+            .nav-tabs {
+                flex-direction: column;
+                width: 100%;
+            }
+            
+            .nav-tabs .nav-link {
+                text-align: center;
+                margin-bottom: 10px;
+                padding: 15px;
+                font-size: 16px;
+            }
+            
+            .nav-tabs .nav-link.active {
+                border-radius: 10px;
+            }
+            
+            /* Regional Office Content */
+            .regional-office-content {
+                padding: 20px;
+                border-radius: 10px;
+            }
+            
+            .contact-detail {
+                flex-direction: column;
+                align-items: flex-start;
+                margin-bottom: 20px;
+            }
+            
+            .contact-detail i {
+                margin-bottom: 10px;
+                align-self: flex-start;
+            }
+            
+            .contact-detail-label {
+                margin-bottom: 5px;
+                font-weight: bold;
+            }
+            
+            /* Form Styling */
+            .get-in-touch-container {
+                padding: 15px;
+            }
+            
+            .form-control {
+                font-size: 16px;
+                padding: 12px;
+            }
+            
+            .map-responsive {
+                height: 300px;
+            }
+            
+            h2 {
+                font-size: 24px;
+                letter-spacing: 0.5px;
+            }
+            
+            .container-fluid {
+                padding-left: 10px;
+                padding-right: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div class="container justify-content-center d-block">
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#link">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="link">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="Home.html" class="navbar-brand">
+                            <img src="images/grp_logo.png" style="width:250px; height: 70px;" class="rounded-pill"></a>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">About Us</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="PeopleBehindUs.html" class="dropdown-item">People Behind Us</a></li>
+                            <li><a href="Impact.html" class="dropdown-item">Impact</a></li>
+                            <li><a href="GoodGovernance.html" class="dropdown-item">Good Governance</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Our Work</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="Education.html" class="dropdown-item">Education</a></li>
+                            <li><a href="Health.html" class="dropdown-item">Health</a></li>
+                            <li><a href="WomenEmpowerment.html" class="dropdown-item">Women Empowerment</a></li>
+                            <li><a href="DisasterResponse.html" class="dropdown-item">Disaster Response</a></li>
+                            <li><a href="Adoption.html" class="dropdown-item">Adoption</a></li>
+                            <li><a href="ChildrenWelfare.html" class="dropdown-item">Children Welfare</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Campaigns</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="ShikshaNaRuke.html" class="dropdown-item">Shiksha Na Ruke</a></li>
+                            <li><a href="StepUpWithHealth.html" class="dropdown-item">Step Up With Health</a></li>
+                            <li><a href="SheCanFly.html" class="dropdown-item">She Can Fly</a></li>
+                            <li><a href="Swabhiman.html" class="dropdown-item">Swabhiman</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Contact Us</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="GetInTouch.html" class="dropdown-item">Get in Touch</a></li>
+                            <li><a href="Faq's.html" class="dropdown-item">FAQ's</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container get-in-touch-container mt-5">
+        <h2 class="text-center mb-4">Get in Touch with Lakshya Foundation</h2>
+        <div class="row">
+            <div class="col-md-6">
+                <form>
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Your Name</label>
+                        <input type="text" class="form-control" id="name" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="email" placeholder="Enter your email address" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="phone" class="form-label">Phone Number</label>
+                        <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number">
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Your Message</label>
+                        <textarea class="form-control" id="message" rows="5" placeholder="Write your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+            <div class="col-md-6">
+                <div class="contact-details">
+                    <h4>Contact Information</h4>
+                    <p><strong><i class="fas fa-user"></i> Founder:</strong> Rajesh Sharma</p>
+                    <p><strong><i class="fas fa-briefcase"></i> Project Manager:</strong> Ananya Verma</p>
+                    <p><strong><i class="fas fa-headset"></i> Support Head:</strong> Vikas Mehta</p>
+                    <p><strong><i class="fas fa-hands-helping"></i> Volunteer Coordinator:</strong> Priya Singh</p>
+                    <p><strong><i class="fas fa-map-marker-alt"></i> Address:</strong> 123 Lakshya Street, City, Country</p>
+                    <p><strong><i class="fas fa-envelope"></i> Email:</strong> contact@lakshyafoundation.org</p>
+                    <p><strong><i class="fas fa-phone"></i> Phone:</strong> +123 456 7890</p>
+                    
+                    <h4 class="mt-4">Follow Us</h4>
+                    <div class="social-buttons">
+                        <a href="#" class="btn btn-primary btn-sm"><i class="fab fa-facebook-f"></i> Facebook</a>
+                        <a href="#" class="btn btn-info btn-sm"><i class="fab fa-twitter"></i> Twitter</a>
+                        <a href="#" class="btn btn-danger btn-sm"><i class="fab fa-instagram"></i> Instagram</a>
+                        <a href="#" class="btn btn-dark btn-sm"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="container-fluid regional-offices-section">
+        <div class="container">
+            <h2 class="text-center mb-5" style="margin-top: 75px; color: #333;
+            margin-bottom: 30px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;">Our Regional Offices</h2>
+            
+            <ul class="nav nav-tabs" id="regionTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link " id="north-tab" data-bs-toggle="tab" data-bs-target="#north" type="button" role="tab">
+                         North Region
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="south-tab" data-bs-toggle="tab" data-bs-target="#south" type="button" role="tab">
+                       South Region
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="west-tab" data-bs-toggle="tab" data-bs-target="#west" type="button" role="tab">
+                        West Region
+                    </button>
+                </li>
+            </ul>
+            
+            <div class="tab-content" id="regionTabsContent">
+                <div class="tab-pane fade show active" id="north" role="tabpanel">
+                    <div class="regional-office-content">
+                        <div class="contact-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span class="contact-detail-label">Address:</span>
+                            B-28, Sector 7, Noida, Uttar Pradesh 201301
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-phone"></i>
+                            <span class="contact-detail-label">Phone:</span>
+                            +91 (0120) 456-7890
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-envelope"></i>
+                            <span class="contact-detail-label">Email:</span>
+                            north@lakshyafoundation.org
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-user"></i>
+                            <span class="contact-detail-label">Regional Head:</span>
+                            Rajesh Kumar
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-pane fade" id="south" role="tabpanel">
+                    <div class="regional-office-content">
+                        <div class="contact-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span class="contact-detail-label">Address:</span>
+                            #42, MG Road, Bangalore, Karnataka 560001
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-phone"></i>
+                            <span class="contact-detail-label">Phone:</span>
+                            +91 (080) 987-6543
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-envelope"></i>
+                            <span class="contact-detail-label">Email:</span>
+                            south@lakshyafoundation.org
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-user"></i>
+                            <span class="contact-detail-label">Regional Head:</span>
+                            Priya Sharma
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-pane fade" id="west" role="tabpanel">
+                    <div class="regional-office-content">
+                        <div class="contact-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span class="contact-detail-label">Address:</span>
+                            A-501, CTM, Ahmedabad, Gujarat 380015
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-phone"></i>
+                            <span class="contact-detail-label">Phone:</span>
+                            +91 (079) 234-5678
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-envelope"></i>
+                            <span class="contact-detail-label">Email:</span>
+                            west@lakshyafoundation.org
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-user"></i>
+                            <span class="contact-detail-label">Regional Head:</span>
+                            Amit Patel
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="container-fluid contact-section">
+        <div class="container">
+            <div class="row">
+                    <div class="contact-info-box">
+                        <h4 style="color: #333;
+                        margin-bottom: 30px;
+                        font-weight: bold;
+                        text-transform: uppercase;
+                        letter-spacing: 1px;">Our Location</h4>
+                        <div style="text-decoration:none; overflow:hidden;max-width:100%;width:100%;height:500px;"><div id="g-mapdisplay" style="height:100%; width:100%;max-width:100%;"><iframe style="height:100%;width:100%;border:0;" frameborder="0" src="https://www.google.com/maps/embed/v1/place?q=101,+haridarshan+park+society+,+baroda+exp+way+,+ctm+,+ahmedabad&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"></iframe></div><a class="from-embedmap-code" href="https://www.bootstrapskins.com/themes" id="get-map-data">premium bootstrap themes</a><style>#g-mapdisplay img.text-marker{max-width:none!important;background:none!important;}img{max-width:none}</style></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer style="margin-top: 50px;">
+        <!-- First Footer Section -->
+        <div class="footer-container">
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">ABOUT US</h4>
+                <ul>
+                    <li><a href="PeopleBehindUs.html">People Behind Us</a></li>
+                    <li><a href="Impact.html">Impact</a></li>
+                    <li><a href="GoodGovernance.html">Good Governance</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">OUR WORK</h4>
+                <ul>
+                    <li><a href="Education.html">Education</a></li>
+                    <li><a href="Health.html">Health</a></li>
+                    <li><a href="WomenEmpowerment.html">Women Empowerment</a></li>
+                    <li><a href="DisasterResponse.html">Disaster Response</a></li>
+                    <li><a href="Adoption.html">Adoption</a></li>
+                    <li><a href="ChildrenWelfare.html">Children Welfare</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">CAMPAIGNS</h4>
+                <ul>
+                    <li><a href="ShikshaNaRuke.html">Shiksha Na Ruke</a></li>
+                    <li><a href="StepUpWithHealth.html">Step Up With Health</a></li>
+                    <li><a href="SheCanFly.html">She Can Fly</a></li>
+                    <li><a href="Swabhiman.html">Swabhiman</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">CONTACT US</h4>
+                <ul>
+                    <li><a href="GetInTouch.html">Get in Touch</a></li>
+                    <li><a href="Faq's.html">FAQ's</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-info">
+                <p><strong>Lakshya Foundation</strong></p>
+                <p>
+                    161 B/4, 3rd Floor, Gulmohar House, Yusuf Sarai Community Centre<br>
+                    New Delhi - 110049 Delhi, India
+                </p>
+                <p>
+                    Contact Us: Tel: +91-11-43123700 | E-mail: <a
+                            href="mailto:info@lakshyafoundation.org">info@lakshyafoundation.org</a>
+                </p>
+            </div>
+
+            <div class="social-media" style="margin-top: 150px;">
+                <a href="https://www.facebook.com/zarana.somani.7"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://x.com/home"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://www.youtube.com/@CRYChildRightsandYou"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.instagram.com/nishit_5002/?hl=en"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/nishit-somani-626a362a2/"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="newsletter">
+            <p>Subscribe to Our Newsletter</p>
+            <form class="footer-subscribe-form">
+                <input type="text" placeholder="Name" class="form-control"><br>
+                <input type="email" placeholder="Email" class="form-control"><br>
+                <input type="submit" value="Subscribe">
+            </form>
+        </div>
+    </footer>
+</body>

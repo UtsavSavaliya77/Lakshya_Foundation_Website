@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+.navbar{
+    position: sticky !important;
+    left: 0% !important;   
+    top: 0 !important;
+    width: 100% !important;
+    z-index: 1000 !important;
+}
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: 100%;
+    overflow-y: auto;
+}
+a{
+    text-decoration: none !important;
+}
+        .card-container {
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .card1 {
+            width: 1000px;
+            border: 1px solid #ddd;
+            border-radius: 15px;
+            background-color: rgb(255, 255, 255);
+            float: left;
+            height: 520px;
+            text-align: unset;
+            transition: transform 0.3s ease;
+        }
+
+        .card1:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 12px rgb(10, 10, 10);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card p {
+            font-size: 20px;
+            color: black;
+            margin: 10px 10px 0px 10px;
+            font-family: 'Open Sans', Arial, sans-serif;
+        }
+
+        .card h3 {
+            margin-left: 10px;
+            font-family: 'Roboto', Arial, sans-serif;
+        }
+
+        p {
+            font-size: 23px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        h1 {
+            font-weight: bold;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 50px;
+        }
+
+        h2,
+        h3 {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 30px;
+        }
+
+        h5 {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 30px;
+        }
+
+        h4 {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 26px;
+        }
+
+        .inspire {
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        /* Styling for 'What We Do' section */
+        .temp h1 {
+            position: relative;
+            color: #2c3e50;
+            padding-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .temp h1::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(to right, #3498db, #2ecc71);
+        }
+
+        .temp p {
+            line-height: 1.8;
+            color: #34495e;
+            text-align: justify;
+            word-spacing: 2px;
+        }
+
+        /* Styling for 'Our Role' section */
+        .temp h2 {
+            color: #2980b9;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+
+        .temp ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .temp ul li {
+            position: relative;
+            background-color: #f8f9fa;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .temp ul li::before {
+            content: '➤';
+            position: absolute;
+            left: -30px;
+            color: #3498db;
+            font-size: 24px;
+            top: 20px;
+        }
+
+        .temp ul li:hover {
+            transform: translateX(10px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .temp ul li h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 22px;
+        }
+
+        .temp ul li p {
+            color: #7f8c8d;
+            margin: 0;
+        }
+
+        .hover-pink:hover {
+            background-color: rgba(250, 147, 163, 0.2);
+        }
+
+        .hover-blue:hover {
+            background-color: rgba(173, 216, 230, 0.2);
+        }
+
+
+        .temp ul li {
+            transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .temp ul li {
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .temp ul li:hover {
+            transform: translateX(10px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        #tsunami {
+            margin-left: 250px;
+            margin-right: 250px;
+        }
+
+        @media only screen and (min-device-width: 430px) and (max-device-width: 430px) and (min-device-height: 932px) and (max-device-height: 932px) and (-webkit-min-device-pixel-ratio: 3) {
+
+            /* Global Responsive Adjustments */
+            body {
+                max-width: 430px;
+                margin: 0 auto;
+                padding: 0 8px;
+                font-size: 14px;
+            }
+
+            #tsunami {
+                margin-left: 50px;
+                margin-right: 50px;
+            }
+
+            .navbar {
+                width: 100%;
+                padding: 10px 0;
+            }
+
+            .navbar-nav {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .navbar-nav .nav-item {
+                width: 100%;
+                text-align: center;
+                margin: 5px 0;
+            }
+
+            /* Typography Adjustments */
+            h1 {
+                font-size: 24px;
+                text-align: center;
+            }
+
+            h2 {
+                font-size: 20px;
+                text-align: center;
+            }
+
+            p {
+                font-size: 16px;
+                line-height: 1.5;
+            }
+
+            /* Carousel Adjustments */
+            #demo .carousel-item img {
+                height: 250px !important;
+                object-fit: cover;
+            }
+
+            /* Our Role Section Adjustments */
+            .temp ul {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .temp ul li {
+                width: 100%;
+                margin-bottom: 15px;
+            }
+
+            /* Footer Adjustments */
+            .newsletter {
+                text-align: center;
+            }
+
+            .footer-subscribe-form input[type="text"],
+            .footer-subscribe-form input[type="email"],
+            .footer-subscribe-form input[type="submit"] {
+                width: 100%;
+                margin-bottom: 10px;
+            }
+
+            /* Card Container Adjustments */
+            .card-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card1 {
+                width: 100% !important;
+                margin-bottom: 20px;
+                height: 50%;
+            }
+
+            /* Responsive Images */
+            img {
+                max-width: 100%;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div class="container justify-content-center d-block">
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#link">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="link">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="Home.html" class="navbar-brand">
+                            <img src="images/grp_logo.png" style="width:250px; height: 70px;" class="rounded-pill"></a>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">About Us</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="PeopleBehindUs.html" class="dropdown-item">People Behind Us</a></li>
+                            <li><a href="Impact.html" class="dropdown-item">Impact</a></li>
+                            <li><a href="GoodGovernance.html" class="dropdown-item">Good Governance</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Our Work</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="Education.html" class="dropdown-item">Education</a></li>
+                            <li><a href="Health.html" class="dropdown-item">Health</a></li>
+                            <li><a href="WomenEmpowerment.html" class="dropdown-item">Women Empowerment</a></li>
+                            <li><a href="DisasterResponse.html" class="dropdown-item">Disaster Response</a></li>
+                            <li><a href="Adoption.html" class="dropdown-item">Adoption</a></li>
+                            <li><a href="ChildrenWelfare.html" class="dropdown-item">Children Welfare</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Campaigns</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="ShikshaNaRuke.html" class="dropdown-item">Shiksha Na Ruke</a></li>
+                            <li><a href="StepUpWithHealth.html" class="dropdown-item">Step Up With Health</a></li>
+                            <li><a href="SheCanFly.html" class="dropdown-item">She Can Fly</a></li>
+                            <li><a href="Swabhiman.html" class="dropdown-item">Swabhiman</a></li>
+                            <li><a href="TayyariKalKi.html" class="dropdown-item">Tayyari Kal Ki</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Contact Us</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="GetInTouch.html" class="dropdown-item">Get in Touch</a></li>
+                            <li><a href="Faq's.html" class="dropdown-item">FAQ's</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div id="demo" class="carousel slide" data-bs-ride="carousel" style="position: relative;">
+        <div class="carousel-indicators">
+            <button data-bs-target="#demo" data-bs-slide-to="0" class="active bg-warning"></button>
+            <button data-bs-target="#demo" data-bs-slide-to="1" class="bg-warning"></button>
+            <button data-bs-target="#demo" data-bs-slide-to="2" class="bg-warning"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="2000">
+                <img src="images/DIS13.jpg" style="width:100%; height:637px">
+            </div>
+            <div class="carousel-item" data-bs-interval="2000">
+                <img src="images/DIS12.jpg" style="width:100%; height:637px">
+            </div>
+            <div class="carousel-item" data-bs-interval="2000">
+                <img src="images/DIS11.jpg" style="width:100%; height:637px">
+            </div>
+        </div>
+    </div>
+    <div>
+        <div style="margin: 50px; text-align: justify;">
+            <h1>WHY DISASTER RESPONSE ?</h1>
+            <br>
+            <p>Disaster response is important because it helps people stay safe and get the
+                support they
+                need after an emergency. It provides essentials like food, water, shelter, and medical care quickly.
+                Acting fast can
+                stop more problems, like people getting sick or buildings being damaged further. Rescue teams work to
+                save lives and
+                protect people from danger, while fixing broken roads, buildings, and services helps life return to
+                normal. Disaster
+                response also helps communities recover faster and feel supported during hard times. By responding
+                quickly, we can
+                stop small problems from turning into bigger ones. It also teaches us how to be better prepared for
+                future
+                emergencies and shows the importance of helping each other. Disaster response brings people together and
+                shows how
+                we can care for one another in tough times.</p>
+        </div>
+        <div class="temp">
+            <div style="margin: 50px; text-align: justify;">
+                <br>
+                <h1>WHAT WE DO</h1>
+                <p>
+                    Disaster response is about helping people quickly after an emergency to keep them safe and meet
+                    their basic needs. It includes rescuing people in danger, giving them food, water, and shelter, and
+                    providing medical care for the injured. Teams work to fix things like electricity, water, and roads
+                    so life can return to normal. They also help people cope with the emotional stress caused by the
+                    disaster. By working together with organizations and volunteers, disaster response ensures that help
+                    reaches those who need it most. It also focuses on preventing further damage and keeping everyone
+                    informed about what to do to stay safe.
+                </p>
+                <h2>Our Role</h2>
+                <p>
+                <ul>
+                    <li class="hover-pink"
+                        style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-size:26px;">
+                        <h3> Helping People in Need</h3>
+                        <p>
+                            Rescue individuals who are in immediate danger and help guide them to safe areas away from
+                            harm.
+                            Distribute essential items like food, clean water, clothing, and blankets to ensure people's
+                            basic needs are met. Set up emergency shelters to provide temporary housing and keep
+                            families
+                            together in safe environments.
+                        </p>
+                    </li>
+                    <li class="hover-blue"
+                        style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-size:26px;">
+                        <h3>Volunteering and Donating</h3>
+                        <p>
+                            Volunteer your time, skills, and energy to assist with relief efforts, whether by providing
+                            physical help or offering expertise in areas like logistics, coordination, or medical aid.
+                            Donate money, clothing, non-perishable food, medical supplies, or other critical items that
+                            can
+                            make a significant difference in the recovery process. Work with local and global
+                            organizations
+                            to ensure resources reach the people who need them the most.
+                        </p>
+                    </li>
+                    <li class="hover-pink"
+                        style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-size:26px;">
+                        <h3>Providing Medical Care</h3>
+                        <p>
+                            Offer first aid to those who are injured, stabilizing their conditions until they can
+                            receive
+                            further treatment.Assist medical teams by helping them distribute medicine, monitor patient
+                            care, or run makeshift clinics. Take measures to prevent the spread of diseases by ensuring
+                            proper sanitation, distributing hygiene products, and providing safe drinking water.
+                        </p>
+                    </li>
+                    <li class="hover-blue"
+                        style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-size:26px;">
+                        <h3>Sharing Information</h3>
+                        <p>
+                            Help spread important updates, including evacuation instructions, emergency numbers, and
+                            safety
+                            tips, to ensure that everyone is informed and prepared. Guide people on how to stay safe
+                            during
+                            and after the disaster, such as what precautions to take, how to secure their surroundings,
+                            and
+                            how to avoid health risks. Use social media or community channels to spread accurate,
+                            up-to-date
+                            information quickly and efficiently.
+                        </p>
+                    </li>
+                    <li class="hover-pink"
+                        style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-size:26px;">
+                        <h3>Rebuilding and Recovery</h3>
+                        <p>
+                            Assist in cleaning up debris, removing rubble, and restoring roads and public spaces to make
+                            them accessible again.Help rebuild homes, schools, and infrastructure to restore communities
+                            and
+                            give people a sense of normalcy. Provide emotional support and comfort to individuals and
+                            families affected by the disaster, offering a listening ear and helping them cope with
+                            stress,
+                            grief, or trauma. Work on long-term recovery plans to ensure communities bounce back
+                            stronger,
+                            focusing on sustainable rebuilding efforts.
+                        </p>
+                    </li>
+                </ul>
+                </p>
+                <br>
+            </div>
+        </div>
+    </div>
+
+    <div style="margin:50px 50px 0px 50px ">
+        <h1>OUR INTERVENTIONS</h1>
+        <div class="card-container" style="margin-top: 20px;">
+            <div class="card card1">
+                <a href="cycloneFani.html" style="text-decoration: none; color: black;">
+                    <img src="images/cf.jpg">
+                    <h3>CYCLONE FANI</h3>
+                    <p>Fourteen districts of Odisha felt the impact of Cyclone Fani on May 3, 2019.
+                        More than 10 million were affected by the worst summer cyclone in the state in 43 years,
+                        according to government data. With power cuts, broken communication channels</p>
+                </a>
+            </div>
+
+            <div class="card card1">
+                <a href="masoodpurFire.html" style="text-decoration: none; color: black;">
+                    <img src="images/mf.jpg">
+                    <h3>MASOODPUR FIRE</h3>
+                    <p>Over 4000 people lost their homes and belongings as a massive fire destroyed
+                        more than 700 jhuggis (shanties) in a slum cluster in Masoodpur area, near Vasant Kunj, in Delhi
+                        in April 2014. Luckily, no casualty was reported though over 20 persons sustained burn injuries.
+                    </p>
+                </a>
+            </div>
+
+            <div class="card card1">
+                <a href="kashmirEarthquake.html" style="text-decoration: none; color: black;">
+                    <img src="images/ke.jpg">
+                    <h3>KASHMIR EARTHQUAKE</h3>
+                    <p>The devastating earthquake in 2005, which took the lives of over 1400 people
+                        in Kashmir, India and nearly 80,000 in Pakistan, destroyed the lives of many as whole villages
+                        became homeless.victims of the quake, undeterred by its limited resources</p>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div style="margin-top: 20px;">
+        <div class="card-container " id="tsunami">
+            <div class="card card1">
+                <a href="tsunami.html" style="text-decoration: none; color: black;">
+                    <img src="images/t.jpg">
+                    <h3>TSUNAMI</h3>
+                    <p>The large scale devastation caused by the 2004 Tsunami in South Asia, including
+                        parts of Tamil Nadu, Kerala, Andhra Pradesh, Pondicherry and Andaman and Nicobar Islands across
+                        the Indian coastline, had shaken the whole world. The disaster affected 2.79 million people and
+                        caused more than 10,000 deaths</p>
+                </a>
+            </div>
+            <div class="card card1">
+                <a href="MaharastraFloods.html" style="text-decoration: none; color: black;">
+                    <img src="images/mhf.jpg">
+                    <h3>MAHARASTRA FLOODS</h3>
+                    <p>The Maharashtra floods of 2005, caused by torrential rainfall, claimed over 5000 lives, as many
+                        more
+                        lost their
+                        homes, their livelihood and families.Hundreds of children had lost their families, their shacks,
+                        their study materials.</p>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="inspire">
+        <h1>CHANGES THAT INSPIRE US</h1>
+
+    </div>
+    <div style="max-width: 800px; margin: 0 auto; border-radius: 8px; overflow: hidden;">
+        <iframe width="100%" height="450" src="https://www.youtube.com/embed/AEq8y_w64T0?si=P6qOSsqBiO0Gp7Rz"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+        </iframe>
+    </div>
+
+    <footer style="margin-top: 50px;">
+        <!-- First Footer Section -->
+        <div class="footer-container">
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">ABOUT US</h4>
+                <ul>
+                    <li><a href="PeopleBehindUs.html">People Behind Us</a></li>
+                    <li><a href="Impact.html">Impact</a></li>
+                    <li><a href="GoodGovernance.html">Good Governance</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">OUR WORK</h4>
+                <ul>
+                    <li><a href="Education.html">Education</a></li>
+                    <li><a href="Health.html">Health</a></li>
+                    <li><a href="WomenEmpowerment.html">Women Empowerment</a></li>
+                    <li><a href="DisasterResponse.html">Disaster Response</a></li>
+                    <li><a href="Adoption.html">Adoption</a></li>
+                    <li><a href="ChildrenWelfare.html">Children Welfare</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">CAMPAIGNS</h4>
+                <ul>
+                    <li><a href="ShikshaNaRuke.html">Shiksha Na Ruke</a></li>
+                    <li><a href="StepUpWithHealth.html">Step Up With Health</a></li>
+                    <li><a href="SheCanFly.html">She Can Fly</a></li>
+                    <li><a href="Swabhiman.html">Swabhiman</a></li>
+                    <li><a href="TayyariKalKi.html">Tayyari Kal Ki</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">CONTACT US</h4>
+                <ul>
+                    <li><a href="GetInTouch.html">Get in Touch</a></li>
+                    <li><a href="Faq's.html">FAQ's</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Second Footer Section -->
+        <div class="footer-bottom">
+            <div class="footer-info">
+                <p><strong>Lakshya Foundation</strong></p>
+                <p>
+                    161 B/4, 3rd Floor, Gulmohar House, Yusuf Sarai Community Centre<br>
+                    New Delhi - 110049 Delhi, India
+                </p>
+                <p>
+                    Contact Us: Tel: +91-11-43123700 | E-mail: <a
+                            href="mailto:info@lakshyafoundation.org">info@lakshyafoundation.org</a>
+                </p>
+            </div>
+
+            <div class="social-media" style="margin-top: 150px;">
+                <a href="https://www.facebook.com/zarana.somani.7"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://x.com/home"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://www.youtube.com/@CRYChildRightsandYou"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.instagram.com/nishit_5002/?hl=en"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/nishit-somani-626a362a2/"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="newsletter">
+            <p>Subscribe to Our Newsletter</p>
+            <form class="footer-subscribe-form">
+                <input type="text" placeholder="Name" class="form-control"><br>
+                <input type="email" placeholder="Email" class="form-control"><br>
+                <input type="submit" value="Subscribe">
+            </form>
+        </div>
+    </footer>
+</body>
+
+</html>

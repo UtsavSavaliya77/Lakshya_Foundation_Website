@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masoodpur Fire</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .navbar {
+            background-color: black !important;
+            position: sticky !important;
+            left: 0% !important;
+            top: 0 !important;
+            width: 100% !important;
+            z-index: 1000 !important;
+        }
+
+        html,
+        body {
+            max-width: 100%;
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            height: 100%;
+            overflow-y: auto;
+        }
+
+        a {
+            text-decoration: none !important;
+        }
+        .main-content img:hover {
+            transition: none;
+            transform: none;
+        }
+        .main-content img {
+            
+            width: 100%;
+            height: 637px;
+        }   
+
+        p {
+            font-size: 23px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        h1 {
+            font-weight: bold;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 50px;
+        }
+
+        h4 {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 26px;
+        }
+
+        /* .main-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        } */
+
+        .hero-banner {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            margin-bottom: 40px;
+        }
+
+        .page-title {
+            text-align: center;
+            color: #333;
+            font-size: 2.8rem;
+            margin-bottom: 30px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        .content-section {
+            margin: 40px auto;
+            background-color: #f8f9fa;
+            padding: 0 20px;
+            border-radius: 10px;
+            max-width: 1200px 
+        }
+
+        .content-text {
+            color: #444;
+            font-size: 1.2rem;
+            line-height: 1.8;
+            text-align: justify;
+            margin-bottom: 20px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .quote-text {
+            font-style: italic;
+            color: #666;
+            border-left: 4px solid #5c80ab ;
+            padding-left: 20px;
+            margin: 30px 0;
+        }
+
+        .section-title {
+            color: #333;
+            font-size: 2.2rem;
+            margin: 40px 0 20px;
+            text-align: center;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+       
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div class="container justify-content-center d-block">
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#link">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="link">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="Home.html" class="navbar-brand">
+                            <img src="images/grp_logo.png" style="width:250px; height: 70px;" class="rounded-pill"></a>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">About Us</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="PeopleBehindUs.html" class="dropdown-item">People Behind Us</a></li>
+                            <li><a href="Impact.html" class="dropdown-item">Impact</a></li>
+                            <li><a href="GoodGovernance.html" class="dropdown-item">Good Governance</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Our Work</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="Education.html" class="dropdown-item">Education</a></li>
+                            <li><a href="Health.html" class="dropdown-item">Health</a></li>
+                            <li><a href="WomenEmpowerment.html" class="dropdown-item">Women Empowerment</a></li>
+                            <li><a href="DisasterResponse.html" class="dropdown-item">Disaster Response</a></li>
+                            <li><a href="Adoption.html" class="dropdown-item">Adoption</a></li>
+                            <li><a href="ChildrenWelfare.html" class="dropdown-item">Children Welfare</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Campaigns</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#" class="dropdown-item">Shiksha Na Ruke</a></li>
+                            <li><a href="StepUpWithHealth.html" class="dropdown-item">Step Up With Health</a></li>
+                            <li><a href="SheCanFly.html" class="dropdown-item">She Can Fly</a></li>
+                            <li><a href="Swabhiman.html" class="dropdown-item">Swabhiman</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mt-3 dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Contact Us</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="GetInTouch.html" class="dropdown-item">Get in Touch</a></li>
+                            <li><a href="Faq's.html" class="dropdown-item">FAQ's</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="main-content">
+        <img src="images/mf.jpg" alt="Masoodpur Fire" class="hero-banner">
+
+        <h1 class="page-title">IMMEDIATE RELIEF FOR MASOODPUR FIRE VICTIMS</h1>
+
+        <div class="content-section">
+            <p class="content-text">
+                Over 4000 people lost their homes and belongings as a massive fire destroyed more than 700 jhuggis
+                (shanties)
+                in a slum cluster in Masoodpur area, near Vasant Kunj, in Delhi in April 2014. Luckily, no casualty was
+                reported though over 20 persons sustained burn injuries.
+            </p>
+
+            <p class="content-text">
+                The slum cluster, spread across five acres, houses over 4,000 people, most of them hailing from West
+                Bengal
+                and working in nearby areas as domestic helps or scrap dealers.
+            </p>
+
+            <p class="content-text">
+                Smile Foundation, acting with urgency in the face of this disaster, conducted a day-long intensive
+                health camp
+                at Masoodpur the very next day. Children and women were the focus of the camp owing to their
+                vulnerability
+                in such a situation, though the camp was open for everybody.
+            </p>
+
+            <p class="content-text">
+                Following up with the health camp, one of the Smile on Wheels mobile hospital units operational in Delhi
+                was
+                pressed into service in the area. Smile on Wheels mobile hospital is equipped with a pathological
+                laboratory,
+                doctor's cabin, ECG, nebuliser, medicines, etc.
+            </p>
+
+            <p class="quote-text">
+                "Dr. Vinita Gupta and Dr. Aditi were supported by Mr. Danish Khan (Lab. Technician) and Mr. Vijay in
+                attending to the most needy people at Masoodpur. In addition to our efforts, various wings of the Delhi
+                Govt., a few other non-profit organisations, civil society groups, volunteers and responsible citizens
+                also
+                worked tirelessly on the ground" - Mr. Uttam Dutta, Smile
+            </p>
+        </div>
+
+        <h2 class="section-title">INTERVENTION</h2>
+        <div class="content-section">
+            <p class="content-text">
+                In response to the devastating fire that broke out in Masoodpur near Vasant Kunj, Delhi, in April 2014,
+                which destroyed over 700 shanties and left around 4,000 people homeless, various relief efforts were
+                undertaken to support the affected residents.
+            </p>
+
+            <p class="content-text">
+                Smile Foundation conducted a day-long intensive health camp focusing on children and women, followed by
+                the deployment of their mobile hospital unit to provide essential medical assistance. Authorities
+                arranged
+                approximately 50 temporary tents to shelter displaced families and provided three daily meals, along
+                with
+                10-15 water tankers and 25 mobile toilets to meet their basic needs.
+            </p>
+
+            <p class="content-text">
+                Additionally, the Municipal Corporation of Delhi (MCD) set up a health camp to address medical concerns
+                arising from the incident. To ensure the safety and security of the affected individuals, a dedicated
+                police team, including an Assistant Commissioner of Police, four inspectors, and three platoons, was
+                deployed to the area.
+            </p>
+        </div>
+    </div>
+    <footer style="margin-top: 50px;">
+        <!-- First Footer Section -->
+        <div class="footer-container">
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">ABOUT US</h4>
+                <ul>
+                    <li><a href="PeopleBehindUs.html">People Behind Us</a></li>
+                    <li><a href="Impact.html">Impact</a></li>
+                    <li><a href="GoodGovernance.html">Good Governance</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">OUR WORK</h4>
+                <ul>
+                    <li><a href="Education.html">Education</a></li>
+                    <li><a href="Health.html">Health</a></li>
+                    <li><a href="WomenEmpowerment.html">Women Empowerment</a></li>
+                    <li><a href="DisasterResponse.html">Disaster Response</a></li>
+                    <li><a href="Adoption.html">Adoption</a></li>
+                    <li><a href="ChildrenWelfare.html">Children Welfare</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">CAMPAIGNS</h4>
+                <ul>
+                    <li><a href="ShikshaNaRuke.html">Shiksha Na Ruke</a></li>
+                    <li><a href="StepUpWithHealth.html">Step Up With Health</a></li>
+                    <li><a href="SheCanFly.html">She Can Fly</a></li>
+                    <li><a href="Swabhiman.html">Swabhiman</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4 style="color:whitesmoke">CONTACT US</h4>
+                <ul>
+                    <li><a href="GetInTouch.html">Get in Touch</a></li>
+                    <li><a href="Faq's.html">FAQ's</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Second Footer Section -->
+        <div class="footer-bottom">
+            <div class="footer-info">
+                <p><strong>Lakshya Foundation</strong></p>
+                <p>
+                    161 B/4, 3rd Floor, Gulmohar House, Yusuf Sarai Community Centre<br>
+                    New Delhi - 110049 Delhi, India
+                </p>
+                <p>
+                    Contact Us: Tel: +91-11-43123700 | E-mail: <a
+                        href="mailto:info@lakshyafoundation.org">info@lakshyafoundation.org</a>
+                </p>
+            </div>
+
+            <div class="social-media" style="margin-top: 150px;">
+                <a href="https://www.facebook.com/zarana.somani.7"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://x.com/home"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://www.youtube.com/@CRYChildRightsandYou"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.instagram.com/nishit_5002/?hl=en"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/nishit-somani-626a362a2/"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="newsletter">
+            <p>Subscribe to Our Newsletter</p>
+            <form class="footer-subscribe-form">
+                <input type="text" placeholder="Name" class="form-control"><br>
+                <input type="email" placeholder="Email" class="form-control"><br>
+                <input type="submit" value="Subscribe">
+            </form>
+        </div>
+    </footer>
+</body>
+
+</html>
